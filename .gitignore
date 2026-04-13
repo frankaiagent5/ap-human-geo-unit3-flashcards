@@ -1,0 +1,23 @@
+﻿# AP Human Geography - Unit 3 Flashcards
+
+Quizlet-ready CSV flashcards for AP Human Geography Unit 3: Cultural Patterns and Processes.
+
+## Terms Covered
+87 key terms from Unit 3 including acculturation, cultural diffusion, language families, religion types, architecture styles, and more.
+
+## How to Import into Quizlet
+1. Go to quizlet.com and create a new set
+2. Click "Import from Word, Excel, Google Docs, etc."
+3. Paste the contents of lashcards.csv
+4. Set the delimiter to "Tab" or "Comma"
+5. Term = first column, Definition = second column
+
+## Format
+CSV with columns: Term,Definition
+"@ | Out-File -FilePath "README.md" -Encoding utf8
+
+# Create .gitignore
+@"
+*.log
+.DS_Store
+Thumbs.db
